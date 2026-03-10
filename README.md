@@ -2,6 +2,14 @@
 
 Automotive-grade CAN bus reference design for breadboard prototyping. Designed in EasyEDA for JLCPCB fabrication with LCSC-sourced components.
 
+## PCB Preview
+
+| Bus side | MCU side |
+|----------|----------|
+| ![Bus side](images/pcb-3d-front-bus-side.png) | ![MCU side](images/pcb-3d-front-mcu-side.png) |
+
+![Protection chain closeup](images/pcb-3d-protection-closeup.png)
+
 ## Design Goals
 
 - **Bus speeds:** 250 kbps, 500 kbps (CAN FD capable for future use)
@@ -57,6 +65,7 @@ Ordered per TI SLLA271 Figure 6 to prevent CMC flyback transients from reaching 
 - `Schematic_2026-03-10.pdf` -- Current schematic export from EasyEDA
 - `review.md` -- Component review decisions and rationale
 - `datasheets/` -- Datasheets for all active components
+- `images/` -- PCB 3D renders and walkthrough video
 
 ## Fabrication
 
